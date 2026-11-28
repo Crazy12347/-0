@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض هبوب 🌹</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div id="petals"></div>
+    <main class="page-shell">
+        <nav>
+            <a class="logo" href="index.html" aria-label="الصفحة الرئيسية">♡</a>
+            <div class="nav-links">
+                <a class="active" href="gallery.html" data-ar="الصور" data-en="Gallery">الصور</a>
+                <a href="birthday.html" data-ar="التهنئة" data-en="Birthday">التهنئة</a>
+                <a href="letter.html" data-ar="الرسالة" data-en="Letter">الرسالة</a>
+            </div>
+            <div class="controls">
+                <button id="languageBtn">English</button>
+                <button id="musicBtn">♫ تشغيل الموسيقى</button>
+            </div>
+        </nav>
+        <section class="gallery">
+            <h2 data-ar="بعض الجمال من هذا العالم" data-en="A little beauty from this world">بعض الجمال من هذا العالم</h2>
+            <p data-ar="مثل هذه اللحظات، أتمنى أن تكون أيامكِ." data-en="May your days be as beautiful as these moments.">مثل هذه اللحظات، أتمنى أن تكون أيامكِ.</p>
+            <div class="gallery-grid">
+                <div class="photo"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800" alt="Pink flowers"><span>Flowers &amp; Love</span></div>
+                <div class="photo"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800" alt="Moonlit mountain night"><span>Under the Moon</span></div>
+                <div class="photo"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Beautiful nature"><span>Peaceful Moments</span></div>
+            </div>
+            <div class="page-navigation">
+                <a class="page-link" href="index.html" data-ar="← العودة" data-en="← Back">← العودة</a>
+                <a class="page-link" href="birthday.html" data-ar="التالية →" data-en="Next →">التالية →</a>
+            </div>
+        </section>
+    </main>
+    <audio id="backgroundMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

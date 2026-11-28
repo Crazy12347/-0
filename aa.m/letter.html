@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رسالة هبوب 💌</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div id="petals"></div>
+    <main class="page-shell">
+        <nav>
+            <a class="logo" href="index.html" aria-label="الصفحة الرئيسية">♡</a>
+            <div class="nav-links">
+                <a href="gallery.html" data-ar="الصور" data-en="Gallery">الصور</a>
+                <a href="birthday.html" data-ar="التهنئة" data-en="Birthday">التهنئة</a>
+                <a class="active" href="letter.html" data-ar="الرسالة" data-en="Letter">الرسالة</a>
+            </div>
+            <div class="controls">
+                <button id="languageBtn">English</button>
+                <button id="musicBtn">♫ تشغيل الموسيقى</button>
+            </div>
+        </nav>
+        <section class="letter-section" id="letter">
+            <div class="letter-card">
+                <span class="letter-icon">💌</span>
+                <h2 data-ar="إلى هبوب..." data-en="Dear Hبوب...">إلى هبوب...</h2>
+                <p id="typedMessage"></p>
+                <div class="signature">With love, always. ♡</div>
+            </div>
+            <div class="page-navigation">
+                <a class="page-link" href="birthday.html" data-ar="← السابق" data-en="← Back">← السابق</a>
+                <a class="page-link" href="gallery.html" data-ar="معرض الصور" data-en="Gallery">معرض الصور</a>
+            </div>
+        </section>
+    </main>
+    <audio id="backgroundMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
